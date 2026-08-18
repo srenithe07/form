@@ -1,0 +1,377 @@
+/* =====================================
+   RESET
+   ===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =====================================
+   BODY
+   ===================================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    padding: 40px 20px;
+
+    background: linear-gradient(
+        135deg,
+        #5b2c83,
+        #8e44ad,
+        #d63384
+    );
+
+    color: #333;
+}
+
+
+/* =====================================
+   MAIN CONTAINER
+   ===================================== */
+
+.container {
+    width: 100%;
+    max-width: 900px;
+
+    margin: auto;
+}
+
+
+/* =====================================
+   FORM BOX
+   ===================================== */
+
+.form-box {
+    background-color: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =====================================
+   HEADING
+   ===================================== */
+
+.heading {
+    text-align: center;
+
+    margin-bottom: 35px;
+
+    padding-bottom: 25px;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.heading h1 {
+    color: #702c91;
+
+    font-size: 34px;
+
+    margin-bottom: 8px;
+}
+
+.heading p {
+    color: #777;
+
+    font-size: 16px;
+}
+
+
+/* =====================================
+   SECTION HEADINGS
+   ===================================== */
+
+form h2 {
+    color: #702c91;
+
+    font-size: 20px;
+
+    margin-top: 30px;
+
+    margin-bottom: 20px;
+
+    padding-bottom: 8px;
+
+    border-bottom: 2px solid #eeeeee;
+}
+
+
+/* =====================================
+   TWO COLUMN ROW
+   ===================================== */
+
+.row {
+    display: flex;
+
+    gap: 20px;
+}
+
+.row .input-group {
+    flex: 1;
+}
+
+
+/* =====================================
+   INPUT GROUP
+   ===================================== */
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group > label {
+    display: block;
+
+    color: #444;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   INPUTS
+   ===================================== */
+
+input[type="text"],
+input[type="number"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid #d5d5d5;
+
+    border-radius: 8px;
+
+    background-color: #fafafa;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+    border-color: #8e44ad;
+
+    background-color: white;
+
+    box-shadow:
+        0 0 0 3px rgba(142, 68, 173, 0.1);
+}
+
+
+textarea {
+    resize: vertical;
+}
+
+
+/* =====================================
+   RADIO BUTTONS
+   ===================================== */
+
+.radio-group {
+    display: flex;
+
+    gap: 30px;
+
+    margin-top: 10px;
+}
+
+.radio-group label {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    font-weight: normal;
+
+    cursor: pointer;
+}
+
+.radio-group input {
+    accent-color: #8e44ad;
+}
+
+
+/* =====================================
+   TERMS
+   ===================================== */
+
+.terms {
+    margin-top: 25px;
+
+    padding: 15px;
+
+    background-color: #f8f4fb;
+
+    border-radius: 8px;
+
+    color: #555;
+
+    font-size: 13px;
+}
+
+.terms label {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 10px;
+
+    line-height: 1.5;
+
+    cursor: pointer;
+}
+
+.terms input {
+    margin-top: 3px;
+
+    accent-color: #8e44ad;
+}
+
+
+/* =====================================
+   BUTTON CONTAINER
+   ===================================== */
+
+.buttons {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 15px;
+
+    margin-top: 30px;
+}
+
+
+/* =====================================
+   CLEAR BUTTON
+   ===================================== */
+
+.reset-btn {
+    padding: 13px 25px;
+
+    background-color: white;
+
+    color: #555;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background-color: #f2f2f2;
+}
+
+
+/* =====================================
+   REGISTER BUTTON
+   ===================================== */
+
+.submit-btn {
+    padding: 13px 30px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: linear-gradient(
+        135deg,
+        #702c91,
+        #d63384
+    );
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 7px 15px rgba(112, 44, 145, 0.3);
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVE
+   ===================================== */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    .form-box {
+        padding: 25px 20px;
+    }
+
+    .heading h1 {
+        font-size: 27px;
+    }
+
+    .row {
+        flex-direction: column;
+
+        gap: 0;
+    }
+
+    .radio-group {
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .reset-btn,
+    .submit-btn {
+        width: 100%;
+    }
+
+}

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Singing Competition Registration</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="form-box">
+
+            <!-- Heading -->
+            <div class="heading">
+                <h1>🎤 Singing Competition</h1>
+                <p>Registration Form</p>
+            </div>
+
+
+            <!-- Registration Form -->
+            <form id="registrationForm">
+
+
+                <!-- Personal Details -->
+                <h2>Personal Details</h2>
+
+                <div class="row">
+
+                    <div class="input-group">
+                        <label for="fullname">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullname"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="input-group">
+                        <label for="age">Age</label>
+
+                        <input
+                            type="number"
+                            id="age"
+                            placeholder="Enter your age"
+                            min="5"
+                            max="100"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- Gender -->
+                <div class="input-group">
+
+                    <label>Gender</label>
+
+                    <div class="radio-group">
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Male"
+                                required
+                            >
+                            Male
+                        </label>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Female"
+                            >
+                            Female
+                        </label>
+
+                        <label>
+                            <input
+                                type="radio"
+                                name="gender"
+                                value="Other"
+                            >
+                            Other
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Contact Details -->
+                <h2>Contact Details</h2>
+
+                <div class="row">
+
+                    <div class="input-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="example@gmail.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="phone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter 10 digit number"
+                            pattern="[0-9]{10}"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="address">
+                        Address
+                    </label>
+
+                    <textarea
+                        id="address"
+                        rows="3"
+                        placeholder="Enter your address"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Competition Details -->
+                <h2>Competition Details</h2>
+
+                <div class="row">
+
+                    <div class="input-group">
+
+                        <label for="category">
+                            Competition Category
+                        </label>
+
+                        <select id="category" required>
+
+                            <option value="">
+                                Select category
+                            </option>
+
+                            <option value="Solo Singing">
+                                Solo Singing
+                            </option>
+
+                            <option value="Duet Singing">
+                                Duet Singing
+                            </option>
+
+                            <option value="Group Singing">
+                                Group Singing
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="language">
+                            Singing Language
+                        </label>
+
+                        <select id="language" required>
+
+                            <option value="">
+                                Select language
+                            </option>
+
+                            <option value="Tamil">
+                                Tamil
+                            </option>
+
+                            <option value="English">
+                                English
+                            </option>
+
+                            <option value="Hindi">
+                                Hindi
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="song">
+                        Song Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="song"
+                        placeholder="Enter the song you will perform"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="experience">
+                        Previous Singing Experience
+                    </label>
+
+                    <textarea
+                        id="experience"
+                        rows="4"
+                        placeholder="Tell us briefly about your singing experience"
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Terms -->
+                <div class="terms">
+
+                    <label>
+
+                        <input
+                            type="checkbox"
+                            id="agreement"
+                            required
+                        >
+
+                        I agree to the rules and regulations
+                        of the singing competition.
+
+                    </label>
+
+                </div>
+
+
+                <!-- Buttons -->
+                <div class="buttons">
+
+                    <button
+                        type="reset"
+                        class="reset-btn"
+                    >
+                        Clear
+                    </button>
+
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                    >
+                        Register Now 🎤
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================================
+         JAVASCRIPT
+         ================================ -->
+
+    <script>
+
+        document
+            .getElementById("registrationForm")
+            .addEventListener("submit", function(event) {
+
+                // Stop the page from refreshing
+                event.preventDefault();
+
+                // Show success message
+                alert("🎉 Registered Successfully!");
+
+                // Clear the form
+                this.reset();
+
+            });
+
+    </script>
+
+</body>
+
+</html>
